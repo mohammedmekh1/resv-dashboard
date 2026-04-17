@@ -1,0 +1,19 @@
+# Dependencies
+node_modules
+.next
+
+# Environment variables
+.env.local
+.env*.local
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.idea
+.vscode
